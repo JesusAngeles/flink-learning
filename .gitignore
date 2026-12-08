@@ -1,0 +1,30 @@
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+
+# Build outputs
+target/
+build/
+out/
+.gradle/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test and coverage output
+coverage/
+.coverage
+htmlcov/
